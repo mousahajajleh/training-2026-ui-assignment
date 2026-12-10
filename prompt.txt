@@ -1,0 +1,9 @@
+
+
+Carefully review the supplied uiTask.mp4 video and recreate the demonstrated Training 2026 web interface using HTML, CSS and vanilla JavaScript. Match the reference layout, colors, typography, spacing and interactions as closely as possible.
+
+Create a red header with the Training 2026 title, a graduation icon, an Arabic/English language toggle, Add content and Clear content controls. Include a responsive sidebar with the navigation labels and colored icons shown in the video. Build a red CSS Animation banner with continuously moving translucent squares and outlined shapes. Beside it, display a realistic rotating anatomical heart using local animation frames from the supplied video, with a transparent background and no clipping.
+
+Include the HTML, CSS and JavaScript educational sections and their colored labels. Make the article scrollable without hiding its final content behind the footer. Implement the sidebar collapse control, language switching, dynamic content addition and removal, clearing added content, and a floating plus button. Keep the footer and controls correctly positioned and adapt the layout to smaller screens.
+
+Use separate index.html, styles.css and script.js files and local assets. Avoid external libraries and dependencies. Include a README explaining how to run the project and its features. Package the completed project for submission.

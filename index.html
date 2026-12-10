@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Training 2026 | CSS Animation</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <a class="brand" href="#dashboard" aria-label="Training 2026 home"><span class="brand-icon"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" ><path d="m2 9 10-5 10 5-10 5zM6 11v6l6 3 6-3v-6m4-2v7"/></svg></span><strong>Training 2026</strong></a>
+      <div class="top-actions">
+        <button id="languageBtn" type="button"><svg class="action-icon" viewBox="0 0 24 24" aria-hidden="true" ><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg> <span data-i18n="language">العربية</span></button>
+        <button id="addBtn" type="button"><svg class="action-icon" viewBox="0 0 24 24" aria-hidden="true" ><path d="M12 5v14M5 12h14"/></svg> <span data-i18n="add">Add content</span></button>
+        <button id="clearBtn" type="button"><svg class="action-icon" viewBox="0 0 24 24" aria-hidden="true" ><path d="M4 6h16M9 6V3h6v3M6 6l1 15h10l1-15M10 10v7m4-7v7"/></svg> <span data-i18n="clear">Clear content</span></button>
+      </div>
+    </header>
+    <div class="workspace">
+      <aside class="sidebar" id="sidebar" aria-label="Navigation">
+        <nav id="nav">
+          <a href="#dashboard"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" style="--icon-color:#4285df"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>Dashboard</a>
+          <a href="#html-editor"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" style="--icon-color:#20b98b"><path d="m8 4-5 8 5 8m8-16 5 8-5 8"/></svg>HTML Editor</a>
+          <a href="#css-styles"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" style="--icon-color:#e6a326"><path d="m4 20 4-1L20 7l-4-4L4 15zM14 5l4 4"/></svg>CSS Styles</a>
+          <a href="#js-console"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" style="--icon-color:#d45aa1"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m7 9 3 3-3 3m6 0h4"/></svg>JS Console</a>
+          <a href="#components"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" style="--icon-color:#4285df"><rect x="3" y="3" width="11" height="11" rx="2"/><rect x="10" y="10" width="11" height="11" rx="2"/></svg>Components</a>
+          <a href="#templates"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" style="--icon-color:#20b98b"><rect x="3" y="4" width="18" height="16" rx="1"/><path d="M10 4v16"/></svg>Templates</a>
+          <a href="#snippets"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" style="--icon-color:#e6a326"><rect x="6" y="5" width="12" height="16" rx="2"/><path d="M9 5V3h6v2M9 11h6m-6 4h6"/></svg>Snippets</a>
+          <a href="#projects"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" style="--icon-color:#d45aa1"><path d="M3 6h7l2 3h9v11H3z"/></svg>Projects</a>
+          <a href="#live-preview"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" style="--icon-color:#4285df"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>Live Preview</a>
+          <a href="#responsive"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" style="--icon-color:#20b98b"><rect x="2" y="4" width="15" height="11" rx="1"/><rect x="16" y="10" width="6" height="10" rx="1"/><path d="M7 19h5m-2-4v4"/></svg>Responsive Design</a>
+          <a href="#color-palette"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" style="--icon-color:#e6a326"><path d="M12 3a9 9 0 1 0 0 18c3 0 0-5 4-5h2a4 4 0 0 0 3-4 9 9 0 0 0-9-9z"/><path d="M7 10h.1M11 7h.1M16 9h.1" stroke-width="3"/></svg>Color Palette</a>
+          <a href="#typography"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" style="--icon-color:#d45aa1"><path d="M3 19 9 5l6 14M5 14h8m4-4h4v9m-4-5h4"/></svg>Typography</a>
+          <a href="#animations"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" style="--icon-color:#4285df"><circle cx="10" cy="12" r="7"/><path d="m9 8 5 4-5 4zM19 5l2 2m-2 12 2-2"/></svg>Animations</a>
+          <a href="#debugger"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" style="--icon-color:#20b98b"><rect x="7" y="6" width="10" height="14" rx="5"/><path d="M12 10v10M3 9h4m-4 5h4m-4 5h5m9-10h4m-4 5h4m-5 5h5M9 6 7 3m8 3 2-3"/></svg>Debugger</a>
+          <a href="#settings"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" style="--icon-color:#e6a326"><circle cx="12" cy="12" r="4"/><path d="M12 2v4m0 12v4M2 12h4m12 0h4M5 5l3 3m8 8 3 3M5 19l3-3m8-8 3-3"/></svg>Settings</a>
+        </nav>
+      </aside>
+      <main class="main-panel" id="mainPanel">
+        <button class="collapse-btn" id="collapseBtn" aria-label="Toggle sidebar" aria-expanded="true" title="Toggle sidebar">◀ ▶</button>
+        <section class="hero" id="dashboard">
+          <div class="hero-art" aria-label="CSS animation demonstration">
+            <span class="shape square one"></span><span class="shape square two"></span>
+            <span class="shape square three"></span><span class="shape square four"></span>
+            <span class="shape square five"></span><span class="shape outline six"></span>
+            <span class="shape outline seven"></span>
+            <h1>CSS Animation</h1>
+          </div>
+          <div class="heart-panel"><img src="assets/heart-rotation.webp" alt="Rotating anatomical heart" class="heart" id="heart"></div>
+        </section>
+        <article class="content" id="content">
+          <h2 data-i18n="heading">HTML, CSS &amp; JavaScript</h2>
+          <p data-i18n="intro">The web platform is built on three complementary technologies. Each has a distinct job, and together they form every page you browse.</p>
+          <h3>HTML</h3>
+          <div class="tech-row"><div class="tech-badge html">HTML</div><p data-i18n="html">HTML (HyperText Markup Language) provides the structure of a page: headings, paragraphs, links, images, and forms. It gives the browser a document to render and gives assistive tools something meaningful to read.</p></div>
+          <h3>CSS</h3>
+          <div class="tech-row"><div class="tech-badge css">CSS</div><p data-i18n="css">CSS (Cascading Style Sheets) controls presentation: layout, color, spacing, typography, and responsiveness. It lets the same HTML adapt to different screen sizes and themes without changing the markup.</p></div>
+          <h3>JavaScript</h3>
+          <div class="tech-row"><div class="tech-badge js">JS</div><p data-i18n="js">JavaScript adds behavior. It runs in the browser to respond to user interaction, update the page without a reload, fetch data from a server, and tie HTML and CSS together into an interactive experience.</p></div>
+          <h3 data-i18n="togetherTitle">How they work together</h3>
+          <p data-i18n="togetherOne">A browser parses HTML into the DOM, applies CSS rules to determine how each element looks, and runs JavaScript to modify both the DOM and the styles over time. Changing text, hiding an element, or reacting to a click all rely on this pipeline.</p>
+          <p data-i18n="togetherTwo">This separation of concerns — structure, presentation, and behavior — is why the same three technologies still power everything from simple static pages to complex single-page applications today.</p>
+          <div id="extraContent" aria-live="polite"></div>
+        </article>
+        <footer>© 2026 Training 2026. All rights reserved.</footer>
+        <button id="floatingAdd" class="floating-add" type="button" aria-label="Add content">+</button>
+      </main>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

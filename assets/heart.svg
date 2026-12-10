@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="420" viewBox="0 0 340 420">
+<defs><radialGradient id="muscle" cx="40%" cy="35%" r="70%"><stop stop-color="#f2afa0"/><stop offset=".45" stop-color="#bc5a55"/><stop offset="1" stop-color="#682c36"/></radialGradient><linearGradient id="artery" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#efa79d"/><stop offset="1" stop-color="#754049"/></linearGradient></defs>
+<g stroke="#76383c" stroke-width="5" stroke-linejoin="round">
+<path fill="url(#artery)" d="M148 161 Q122 109 128 38 L156 28 Q171 84 175 98 Q189 98 199 72 L201 22 L231 24 L226 96 Q250 98 257 76 L262 37 L285 47 Q297 117 260 170Z"/>
+<path fill="url(#artery)" d="M108 156 Q82 122 84 92 Q88 75 107 75 Q126 91 139 142Z"/>
+<path fill="url(#muscle)" d="M165 129 Q126 110 104 141 Q78 162 70 204 Q65 249 92 290 Q115 326 145 340 Q155 380 179 399 Q211 379 232 347 Q266 312 272 259 Q276 218 259 183 Q240 140 208 132 Q181 121 165 129Z"/>
+<path fill="#d78379" d="M99 187 Q61 143 96 130 Q124 122 156 159 Q154 195 127 218Z"/>
+<path fill="#a84f57" d="M227 155 Q277 154 289 202 Q294 239 266 265 L231 245Z"/>
+<path fill="none" stroke="#6d303a" stroke-width="4" d="M175 161 Q173 211 189 258 Q182 307 177 376 M128 229 Q150 231 168 260 M220 236 Q201 266 194 311"/>
+<path fill="none" stroke="#edb4a5" stroke-width="6" d="M112 177 Q143 151 161 177 M213 162 Q237 170 252 198"/>
+<path fill="none" stroke="#7c2337" stroke-width="8" d="M177 194 Q141 220 144 253 Q118 263 116 302 M195 205 Q239 224 233 265 Q249 290 223 324 M171 269 Q159 303 166 341"/>
+<path fill="none" stroke="#f1bbb2" stroke-width="3" d="M176 194 Q145 216 144 251 M196 205 Q237 224 230 260 M166 276 Q152 306 164 340"/>
+</g>
+</svg>
